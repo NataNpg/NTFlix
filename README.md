@@ -10,7 +10,7 @@
 
 <p align="center">
   <img alt="Android 5.0+" src="https://img.shields.io/badge/Android-5.0%2B-3DDC84?logo=android&logoColor=white">
-  <img alt="Versão 1.0.26" src="https://img.shields.io/badge/vers%C3%A3o-1.0.26-E50914">
+  <img alt="Versão 1.0.36" src="https://img.shields.io/badge/vers%C3%A3o-1.0.36-E50914">
   <img alt="Android TV, Fire TV e TV Box" src="https://img.shields.io/badge/Android%20TV%20%C2%B7%20Fire%20TV%20%C2%B7%20TV%20Box-2a2a30">
 </p>
 
@@ -87,5 +87,5 @@ O NTFlix não fornece, hospeda ou distribui conteúdo. O aplicativo apenas repro
 ---
 
 <p align="center">
-  <sub>NTFlix · versão 1.0.26 (build 27)</sub>
+  <sub>NTFlix · versão 1.0.36 (build 37)</sub>
 </p>
